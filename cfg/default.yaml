@@ -1,0 +1,46 @@
+task: regression
+mode: train
+
+# Train settings
+amp: False
+angle: 30
+batch: 6
+cos_lr: False
+dataset_path:
+deterministic: True
+device: "0"
+exist_ok: False
+epochs: 200
+freeze: None
+imgsz: 512
+max_velocity: 30
+model: "cfg/ShipVelocity_backbone.yaml"
+name:
+optimizer: auto
+patience: 80
+pretrained: False
+project:
+resume: False
+save: True
+save_period: -1
+seed: 0
+time: # (float, optional) number of hours to train for, overrides epochs if supplied
+verbose: True
+workers: 8
+
+# Val settings
+half: False
+plots: True
+save_txt: False
+show: True
+val: True
+
+# Hyperparameters
+nbs: 16
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_bias_lr: 0.0
+warmup_momentum: 0.8
+lr0: 0.001
+lrf: 0.01    # final learning rate (lr0 * lrf)
+momentum: 0.937
